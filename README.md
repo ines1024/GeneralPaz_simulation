@@ -16,10 +16,10 @@ simulation.
 To model highway traffic as a **time-dependent stochastic system**,
 where:
 
--   Vehicle speeds follow probability distributions\
--   Arrival rates vary by time of day (peak vs off-peak)\
--   Vehicle interactions generate congestion and collisions\
--   Speed violations are detected at fixed control points\
+-   Vehicle speeds follow probability distributions
+-   Arrival rates vary by time of day (peak vs off-peak)
+-   Vehicle interactions generate congestion and collisions
+-   Speed violations are detected at fixed control points
 -   Statistical metrics are collected for analysis
 
 The simulation runs over a full 24-hour cycle and exports aggregated
@@ -29,11 +29,11 @@ results.
 
 ##  Modeling Highlights
 
--   Microscopic vehicle-based simulation\
--   Normally distributed speeds (peak/off-peak regimes)\
--   State-dependent acceleration logic\
--   Endogenous collision generation\
--   Speed camera enforcement system\
+-   Microscopic vehicle-based simulation
+-   Normally distributed speeds (peak/off-peak regimes)
+-   State-dependent acceleration logic
+-   Endogenous collision generation
+-   Speed camera enforcement system
 -   Hourly statistical aggregation
 
 This system can be interpreted as a **discrete-time stochastic dynamic
@@ -43,11 +43,11 @@ process** with state-dependent transitions.
 
 ##  Collected Metrics
 
--   Vehicle count per hour\
--   Average travel time\
--   Average speed\
--   Collision count\
--   Fine count\
+-   Vehicle count per hour
+-   Average travel time
+-   Average speed
+-   Collision count
+-   Fine count
 -   Speed distribution at checkpoints
 
 Results are exported to CSV for further statistical analysis and
@@ -69,9 +69,9 @@ visualization.
 
 ## Technologies
 
--   Python\
--   Pygame (visual simulation)\
--   Matplotlib (analysis & plots)\
+-   Python
+-   Pygame (visual simulation)
+-   Matplotlib (analysis & plots)
 -   CSV (data export)
 
 ------------------------------------------------------------------------
@@ -80,10 +80,10 @@ visualization.
 
 This project demonstrates:
 
--   Applied stochastic modeling\
--   Dynamic systems simulation\
--   Event-driven architecture\
--   Statistical data pipeline design\
+-   Applied stochastic modeling
+-   Dynamic systems simulation
+-   Event-driven architecture
+-   Statistical data pipeline design
 -   Real-world system abstraction
 
 It reflects the power of combining probability, simulation, and data
